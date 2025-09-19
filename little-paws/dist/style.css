@@ -1,0 +1,304 @@
+/* Colors */
+:root {
+    --light-green: #e9edc9;
+    --cream: #fefae0;
+    --light-cream: #faedcd;
+    --dark-green: #d4a373;
+}
+
+/* General Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--cream);
+    color: #333;
+    padding: 1rem;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Header Styling */
+header {
+    background-color: var(--dark-green);
+    padding: 1rem 0;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+}
+
+.logo-title img {
+    max-width: 100px;
+    margin-right: 10px;
+}
+
+.logo-title h1 {
+    font-family: 'Shrikhand',cursive;
+    color: black;
+    font-size: 3rem;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    flex-grow: 1;
+    justify-content: center;
+}
+.nav-links li {
+    margin-right: 1rem;
+}
+.nav-links :hover{
+    color: #000;
+    text-decoration: underline;
+}
+
+.nav-links a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.btn:hover {
+    background-color:black;
+    transition: color 0.3s ease-out;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    background-color: var(--light-cream);
+}
+
+.hero-content {
+    max-width: 40%;   /* reduce text width */
+    margin-left: 3rem; /* keep spacing on left */
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-family: 'Shrikhand', cursive;
+    color: var(--dark-green);
+}
+
+.hero-content p {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-image {
+    flex: 1;              /* take all leftover space */
+    margin-right: 3rem;   /* keep margin on right edge */
+    display: flex;
+    justify-content: flex-end; /* align image properly inside */
+}
+
+.hero-image img {
+    width: 70%;       /* expand within its container */
+    max-width: 600px;  /* control maximum width */
+    height: auto;      /* keep aspect ratio */
+    border-radius: 10px;
+    object-fit: contain;
+   /* prevent cropping */
+}
+
+
+.btn{
+    margin-left: 2rem;
+}
+/* Video Section Styling */
+/* Video Section Styling */
+.video-section {
+    margin: 3rem;
+    text-align: center;
+}
+
+.video-section h2 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    font-family: 'Shrikhand', cursive;
+    color: var(--dark-green);
+}
+
+.video-container {
+    position: relative;
+    width: 90%;              /* ✅ take 60% of page width */
+    margin: 0 auto;          /* center the video */
+    border-radius: 10px;
+    overflow: hidden;
+    background: #000;
+}
+
+/* Keep video responsive */
+.video-container iframe {
+    width: 100%;
+    aspect-ratio: 16/9;   /* keeps proper height */
+    height: auto;
+    border: 0;
+    border-radius: 10px;
+    display: block;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+    }
+
+    .nav-links li {
+        margin: 0.5rem 0;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-content, .hero-image {
+        max-width: 100%;
+    }
+}
+body {
+    margin: 0;
+    font-family: 'Shrikhand', cursive;
+    background-color: #f4f4f4;
+}
+
+.client-section {
+    text-align: center;
+    width: 100%;
+    /* margin: 0 auto; */
+    /* margin-top: 3rem;
+    margin-bottom: 3rem; */
+    padding: 30px 30px;
+    background-color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.client-section h2 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.client-images {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px; /* Adjust gap between images as needed */
+    padding: 0 10px; /* Optional: small padding to prevent images from touching the edges */
+     padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+
+}
+.client-images img:hover{
+    transition: ease-in-out;
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.client-images img {
+    max-width: 150px; /* Adjust size as needed */
+    height: auto;
+      background-color: #fff;
+}
+body {
+    margin: 0;
+    font-family: 'Shrikhand', cursive;
+    background-color: #f4f4f4;
+}
+
+.services-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffffff;
+}
+
+.services-section h2 {
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-item {
+    flex: 1;
+    max-width: 250px;
+    min-width: 200px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.service-item i {
+    font-size: 40px;
+    color: #b5651d; /* Customize the color as needed */
+    margin-bottom: 15px;
+}
+
+.service-item h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #7a3d3d; /* Customize the color as needed */
+}
+
+.service-item p {
+    font-size: 16px;
+    color: #333;
+}
+body { font-family: Arial, sans-serif; }
+.contact-section
+{
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  padding: 20px;
+}
+.contact-form, .contact-image
+{ flex: 1;
+  
+  padding: 20px; 
+}
+.contact-form form { display: flex; flex-direction: column; } .contact-form label { margin-bottom: 5px; } .contact-form input, .contact-form textarea { margin-bottom: 15px; padding: 10px; border: 1px solid #ccc; border-radius: 5px; } .contact-form button { padding: 10px; background-color: #6d1b1b; color: white; border: none; border-radius: 5px; cursor: pointer; } .contact-form button:hover { background-color: #531313; } .contact-image img { width: 100%; height: auto; border-radius: 10px; }
